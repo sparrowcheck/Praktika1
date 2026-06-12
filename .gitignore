@@ -1,0 +1,33 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
+*.exe 
+*.dll  
+*.lib
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Логи
+*.log
+*.toc
+*.pkg
+*.pyz
+*.html
+*.zip
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Файлы редактора
+*.vscode/
+*.idea/ 
